@@ -1,0 +1,63 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; overflow: hidden; }
+body {
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Baloo 2', system-ui, sans-serif;
+  color: #4a1030;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.app {
+  position: relative;
+  height: 100%;
+  background: radial-gradient(circle at 50% 40%, #fff3c4, #ffc3dc 60%, #c9a7ff);
+  transition: background 1s;
+}
+.app.hell {
+  background: radial-gradient(circle at 50% 40%, #fff06a, #ff7a59 55%, #d6246e);
+}
+canvas { touch-action: none; }
+
+.intro {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  background: rgba(255, 240, 248, 0.75);
+  backdrop-filter: blur(6px);
+  text-align: center; padding: 24px;
+}
+.intro h1 { font-size: clamp(2.4rem, 9vw, 4.5rem); }
+.intro p { font-size: 1.3rem; }
+.intro button {
+  font: inherit; font-size: 1.3rem; font-weight: bold;
+  padding: 16px 28px; border: none; border-radius: 999px; cursor: pointer;
+  color: white; background: linear-gradient(135deg, #ff4f8b, #a45cff);
+  box-shadow: 0 10px 25px rgba(164, 92, 255, 0.4);
+}
+
+.top, .bottom {
+  position: absolute; left: 0; right: 0;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  padding: 18px; pointer-events: none;
+}
+.top { top: 0; }
+.bottom { bottom: 0; padding-bottom: 28px; }
+
+.silly { font-size: 1.6rem; font-weight: bold; }
+.meter { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 0.85rem; }
+.bar { width: 200px; height: 14px; border-radius: 999px; background: rgba(255,255,255,0.6); overflow: hidden; }
+.fill { height: 100%; background: linear-gradient(90deg, #ffcc00, #ff4f8b, #a45cff); border-radius: 999px; }
+.hellbanner {
+  font-size: 1.2rem; font-weight: 900; color: white;
+  background: #d6246e; padding: 8px 16px; border-radius: 12px;
+}
+
+.card {
+  max-width: 480px; width: 100%;
+  background: white; border-radius: 20px; padding: 18px 22px;
+  font-size: 1.15rem; text-align: center;
+  box-shadow: 0 12px 30px rgba(74, 16, 48, 0.2);
+}
+.hint { font-size: 0.9rem; opacity: 0.75; text-align: center; }
+
+.burst { position: absolute; left: 50%; top: 50%; pointer-events: none; }
+.emoji { position: absolute; font-size: 2.2rem; }
